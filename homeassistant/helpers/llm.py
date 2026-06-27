@@ -1260,9 +1260,9 @@ class GetLiveContextTool(Tool):
                 description=(
                     "Filter entities by domain"
                     " (e.g. 'light', 'sensor')."
-                    " Accepts a single domain or a list."
+                    " Accepts a list of one or more domains."
                 ),
-            ): vol.Any(cv.string, [cv.string]),
+            ): [cv.string],
             vol.Optional(
                 "area",
                 description="Filter entities by area name or alias (case-insensitive).",
